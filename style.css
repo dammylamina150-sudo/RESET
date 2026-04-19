@@ -1,0 +1,242 @@
+.header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 200px;
+    height: 180sspx;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #fff;
+    text-align: center;
+}
+.nav-buttons {
+    margin-top: 25px;          /* space from hero section */
+    display: flex;
+    flex-wrap: wrap;           /* allows wrapping on small screens */
+    justify-content: center;   /* center them */
+    gap: 12px;                 /* space BETWEEN buttons */
+}
+.nav-buttons button {
+    background: #1e293b;
+    color: white;
+    padding: 12px 18px;        /* internal spacing */
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+.nav-buttons button:hover {
+    background: #22c55e;
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .nav-buttons {
+        gap: 8px;
+    }
+
+    .nav-buttons button {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+}
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.subtext {
+    color: #cbd5f5;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: linear-gradient(to right, #22c55e, #16a34a);
+    color: white;
+}
+
+.secondary-btn {
+    background: #1e293b;
+    color: white;
+}
+
+.section {
+    margin: 40px 0;
+}
+
+.meme img {
+    width: 70%;
+    max-width: 450px;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+}
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+.top-bar {
+    width: 100%;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.back-btn {
+    background: #1e293b;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #22c55e;
+}
+.top-bar {
+    position: sticky;
+    top: 0;
+    background: #0f172a;
+    z-index: 1000;
+}
+.reset-meter {
+    margin-top: 40px;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 12px;
+}
+
+#meterSlider {
+    width: 100%;
+    margin: 20px 0;
+}
+
+#meterValue {
+    font-size: 24px;
+}
+
+#meterStatus {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#meterMessage {
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.spin-wheel {
+    margin-top: 40px;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 12px;
+}
+
+#wheelResult {
+    margin: 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #cbd5f5;
+}
+
+.spin-btn {
+    background: linear-gradient(to right, #22c55e, #16a34a);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.spin-btn:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

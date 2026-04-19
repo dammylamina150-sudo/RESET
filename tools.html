@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reset Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🧠 Reset Tools</h1>
+    <p>Welcome to your reset zone.</p>
+
+    <div class="top-bar">
+    <button class="back-btn" onclick="goHome()">⬅ Back</button>
+</div>
+
+<div class="reset-meter">
+
+    <h2>🧠 Reset Meter</h2>
+    <p>How cooked are you right now?</p>
+
+    <input type="range" min="0" max="100" value="50" id="meterSlider">
+
+    <h3 id="meterValue">50%</h3>
+
+    <div id="meterStatus">🟡 Shaky</div>
+    <p id="meterMessage">You're not safe… step away a bit.</p>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="spin-wheel">
+
+    <h2>🎡 Spin the Reset</h2>
+    <p>Let fate decide your next move...</p>
+
+    <div id="wheelResult">Click spin to reset</div>
+
+    <button class="spin-btn" onclick="spinWheel()">🎯 Spin</button>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
